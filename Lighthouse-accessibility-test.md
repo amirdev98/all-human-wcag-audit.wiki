@@ -13,8 +13,8 @@ Wat ging goed:
 ### [aria-*] attributes match their roles
 Niet alle ARIA role-attribute combinaties zijn geldig. Deze regel controleert of elke rol is voorzien van toegestane attributen.
 
-### 
-
+### [aria-hidden="true"] is not present on the document <body>
+Documentinhoud is niet toegankelijk voor ondersteunende technologie als <body aria-hidden="true">.
 
 
 
