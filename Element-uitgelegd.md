@@ -65,7 +65,7 @@ Zorgt ervoor dat elke koppeling een toegankelijke naam heeft.
 
 
 
- ### Lists contain only <li> elements and script supporting elements (<script> and <template>).
+ ### Lists contain only <li> elements and script supporting elements (<script> and 
 Zorgt ervoor dat lijsten correct zijn gestructureerd.
 
 
