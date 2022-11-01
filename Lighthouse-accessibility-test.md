@@ -8,6 +8,8 @@ Het probleem is dat de background en foreground hebben niet genoeg contrast rati
 <img width="960" alt="Screenshot_20221025_122811" src="https://user-images.githubusercontent.com/81859699/197750531-c5f4f5f6-8d04-4e8c-8597-71d18cb3aceb.png">
 
 Wat ging goed:
+#[aria-*] attributes match their roles
+Niet alle ARIA role-attribute combinaties zijn geldig. Deze regel controleert of elke rol is voorzien van toegestane attributen.
 
 
 
