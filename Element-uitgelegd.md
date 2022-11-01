@@ -1,5 +1,5 @@
 
-
+```html
 ### [aria-*] attributes match their roles
 Niet alle ARIA role-attribute combinaties zijn geldig. Deze regel controleert of elke rol is voorzien van toegestane attributen.
 
@@ -65,7 +65,7 @@ Zorgt ervoor dat elke koppeling een toegankelijke naam heeft.
 
 
 
- ### Lists contain only <li> elements and script supporting elements script and template
+ ### Lists contain only <li> elements and script supporting elements <script> and <template>
 Zorgt ervoor dat lijsten correct zijn gestructureerd.
 
 
@@ -79,4 +79,4 @@ Zorgt ervoor dat expliciete tabindexkenmerken die groter zijn dan 0 nooit worden
 
  ### Heading elements appear in a sequentially-descending order
 Zorgt ervoor dat de volgorde van de koppen semantisch correct is.
-
+```
