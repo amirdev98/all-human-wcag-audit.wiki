@@ -10,8 +10,10 @@ Het probleem is dat de background en foreground hebben niet genoeg contrast rati
 Wat ging goed:
 
 
-# [aria-*] attributes match their roles
+### [aria-*] attributes match their roles
 Niet alle ARIA role-attribute combinaties zijn geldig. Deze regel controleert of elke rol is voorzien van toegestane attributen.
+
+### 
 
 
 
