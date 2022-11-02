@@ -110,10 +110,9 @@ er zijn 4 clickbaare knoppen op de linke kant maar ze zijn niet zichtbaar
 
 ## Headings and landmarks
 Hele goede HTML hiërarchie te zien.
- Er is alleen ```html
+ Er is alleen 
 een <h1> die mist en 2 <h2> die leeg zijn.
 Landmarks zitten goed eruit.
-```
 
 
 
