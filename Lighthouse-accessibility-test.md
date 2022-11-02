@@ -95,4 +95,8 @@ Zorgt ervoor dat de volgorde van de koppen semantisch correct is.
 
 
 ```
+# Keyboard check
+Tabben gaat volgens de visuele volgorde.
+Er bestaan op de linkekant onzichtbare knoppen om te scrollen.
+voor de rest is alles op volgorde
 
