@@ -103,4 +103,7 @@ voor de rest is alles op volgorde
 # Screenreader test
 
 Alle links hebben een duidelijke naam, nav tab werkt prima, alleen de links op de linke kant zijn zonder beschrijving omdat onzichtbaar.
-
+## Interactive elementen
+Als ik op de menu click da word de pagina wat donkerer
+Het logo is clickbaar en van daar kom je op de home pages De social media iconen werken prima
+er zijn 4 clickbaare knoppen op de linke kant maar ze zijn niet zichtbaar 
