@@ -100,3 +100,7 @@ Tabben gaat volgens de visuele volgorde.
 Er bestaan op de linkekant onzichtbare knoppen om te scrollen.
 voor de rest is alles op volgorde
 
+# Screenreader test
+
+Alle links hebben een duidelijke naam, nav tab werkt prima, alleen de links op de linke kant zijn zonder beschrijving omdat onzichtbaar.
+
