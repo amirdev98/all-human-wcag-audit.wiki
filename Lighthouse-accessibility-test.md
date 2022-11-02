@@ -112,6 +112,7 @@ er zijn 4 clickbaare knoppen op de linke kant maar ze zijn niet zichtbaar
 Hele goede HTML hiërarchie te zien.
  Er is alleen ```html
 een <h1> die mist en 2 <h2> die leeg zijn.
+Landmarks zitten goed eruit.
 ```
 
 
